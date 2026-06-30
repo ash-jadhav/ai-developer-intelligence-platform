@@ -1,0 +1,50 @@
+#ai-dev-intelligence-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #6272f3, #4143cd);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(98, 114, 243, 0.4), 0 1px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  letter-spacing: -0.01em;
+  outline: none;
+  user-select: none;
+  animation: ai-dev-slide-in 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+#ai-dev-intelligence-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(98, 114, 243, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+#ai-dev-intelligence-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 12px rgba(98, 114, 243, 0.3);
+}
+
+#ai-dev-intelligence-btn:focus-visible {
+  outline: 2px solid rgba(98, 114, 243, 0.8);
+  outline-offset: 2px;
+}
+
+@keyframes ai-dev-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
